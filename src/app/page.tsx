@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   Activity,
   AlertCircle,
@@ -93,16 +94,16 @@ export default function HomePage() {
             </a>
           </nav>
 
-          <a
-            href="#pilot"
+          <Link
+            href="/dashboard"
             className={cn(
               buttonVariants({ size: "sm" }),
               "bg-slate-950 text-white hover:bg-slate-800"
             )}
           >
-            NH-9 Pilot
+            Live Dashboard
             <ArrowRight className="ml-1 size-3.5" />
-          </a>
+          </Link>
         </div>
       </header>
 
@@ -145,24 +146,24 @@ export default function HomePage() {
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3 pt-1">
-                  <a
-                    href="#system"
+                  <Link
+                    href="/dashboard"
                     className={cn(
                       buttonVariants({ size: "lg" }),
                       "h-11 bg-slate-950 px-5 text-sm font-semibold text-white hover:bg-slate-800"
                     )}
                   >
-                    Explore the 5-Part System
+                    Launch Live NH-9 Dashboard
                     <ArrowRight className="ml-1.5 size-4" />
-                  </a>
+                  </Link>
                   <a
-                    href="#impact"
+                    href="#system"
                     className={cn(
                       buttonVariants({ variant: "outline", size: "lg" }),
                       "h-11 border-stone-300 bg-white px-5 text-sm font-semibold text-slate-900 hover:bg-stone-100"
                     )}
                   >
-                    View Pilot Targets &amp; Budget
+                    Explore the 5-Part System
                   </a>
                 </div>
               </div>
